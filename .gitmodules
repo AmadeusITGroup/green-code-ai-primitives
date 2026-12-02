@@ -1,0 +1,3 @@
+[submodule "upstream/reference-implementations"]
+	path = upstream/reference-implementations
+	url = https://github.com/Green-Software-Foundation/reference-implementations.git

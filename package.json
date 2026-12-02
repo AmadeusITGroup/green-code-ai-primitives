@@ -1,0 +1,16 @@
+{
+  "name": "green-code-ai-primitives",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI Primitives Hub overlay for the GSF green-code skill.",
+  "scripts": {
+    "validate": "ai-primitives-hub collection validate",
+    "build": "ai-primitives-hub bundle build --collection-file collections/green-code.collection.yml --version 0.1.0 --repo-slug AmadeusITGroup-green-code-ai-primitives"
+  },
+  "devDependencies": {
+    "@ai-primitives-hub/cli": "0.2.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

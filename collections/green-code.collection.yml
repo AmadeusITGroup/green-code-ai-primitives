@@ -1,0 +1,14 @@
+id: green-code
+name: Green Code
+description: Green software guidance from the Green Software Foundation reference implementations.
+version: 0.1.0
+author: Green Software Foundation
+tags:
+  - sustainability
+  - green-software
+  - skills
+items:
+  - path: upstream/reference-implementations/tools/gsf/green-code-skill/SKILL.md
+    kind: skill
+    title: Green Code Skill
+    description: Apply Green Software Foundation patterns and SCI principles during software design and review.
