@@ -28,7 +28,7 @@ build failed with Hub CLI 0.2.1 but succeeded with the pinned 0.2.2.
 
 The GitHub source requires a release containing a bundle ZIP and a deployment
 manifest. After review, the manually dispatched release workflow publishes
-`green-code-v0.1.0`; it never publishes on an ordinary push. Update the version
+`green-code-v0.1.1`; it never publishes on an ordinary push. Update the version
 in the collection, package, build command and release workflow together before
 a later release. A validated local build is not proof of publication, Hub
 discovery or installation. Refer to

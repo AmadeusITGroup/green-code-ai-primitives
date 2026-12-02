@@ -1,7 +1,7 @@
 id: green-code
 name: Green Code
 description: Green software guidance from the Green Software Foundation reference implementations.
-version: 0.1.0
+version: 0.1.1
 author: Green Software Foundation
 tags:
   - sustainability

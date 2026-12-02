@@ -28,8 +28,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create green-code-v0.1.0 \
-            --title "green-code 0.1.0" \
-            --notes "Green Code collection 0.1.0" \
+          gh release create green-code-v0.1.1 \
+            --title "green-code 0.1.1" \
+            --notes "Green Code collection 0.1.1" \
             dist/green-code/green-code.bundle.zip \
             dist/green-code/deployment-manifest.yml

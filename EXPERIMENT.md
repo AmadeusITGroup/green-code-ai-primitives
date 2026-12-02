@@ -31,7 +31,7 @@ The installed 0.2.1 builder failed to resolve a skill inside the committed
 gitlink; the pinned 0.2.2 builder can build it. Local validation is separate
 from GitHub source discovery and target installation. Publishing is an explicit
 manual workflow; neither a push nor local tests create a release. The workflow
-uses the `green-code-v0.1.0` release tag and supplies the ZIP and standalone
+uses the `green-code-v0.1.1` release tag and supplies the ZIP and standalone
 manifest. Its behavior and real installation still require remote verification.
 
 The local dependency install reported eight moderate advisory findings; review
