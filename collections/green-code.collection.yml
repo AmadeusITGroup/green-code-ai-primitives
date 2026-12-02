@@ -12,3 +12,5 @@ items:
     kind: skill
     title: Green Code Skill
     description: Apply Green Software Foundation patterns and SCI principles during software design and review.
+readme:
+  path: README.md
